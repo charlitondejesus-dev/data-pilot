@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.test-tmp/
+.streamlit-local/
+*.py[cod]
+data/processed/*.csv
+!data/processed/.gitkeep
